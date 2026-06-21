@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+*.db
+*.sqlite3
+
+products.xlsx
+old_products.xlsx
+changes_report.xlsx
